@@ -1,0 +1,515 @@
+/* =====================================================
+   Ocean Blue Student Grade Management System
+   Main Stylesheet
+===================================================== */
+
+
+/* ===============================
+   GLOBAL RESET
+================================ */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/* ===============================
+   BODY
+================================ */
+
+body {
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e0f7ff,
+            #ffffff
+        );
+
+    min-height:100vh;
+
+    color:#333;
+
+}
+
+
+
+/* ===============================
+   HEADER
+================================ */
+
+header {
+
+    background:
+        linear-gradient(
+            135deg,
+            #0077b6,
+            #00b4d8
+        );
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,.2);
+
+}
+
+
+
+header h1 {
+
+    font-size:36px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+header p {
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* ===============================
+   MAIN CONTAINER
+================================ */
+
+main {
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:40px auto;
+
+}
+
+
+
+
+
+/* ===============================
+   CARD DESIGN
+================================ */
+
+.card {
+
+    background:white;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+    border-radius:15px;
+
+
+    box-shadow:
+
+        0 10px 25px rgba(0,0,0,.12);
+
+}
+
+
+
+.card h2 {
+
+    color:#0077b6;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+/* ===============================
+   FORM
+================================ */
+
+.form-group {
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:18px;
+
+}
+
+
+
+label {
+
+    font-weight:bold;
+
+    margin-bottom:8px;
+
+    color:#023e8a;
+
+}
+
+
+
+
+input {
+
+    padding:12px;
+
+    border-radius:8px;
+
+    border:
+
+        1px solid #ccc;
+
+    font-size:16px;
+
+}
+
+
+
+input:focus {
+
+    outline:none;
+
+    border-color:#0077b6;
+
+    box-shadow:
+
+        0 0 8px
+
+        rgba(0,119,182,.4);
+
+}
+
+
+
+
+
+/* ===============================
+   BUTTONS
+================================ */
+
+button {
+
+    padding:
+
+        12px 20px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+
+
+
+
+/* SAVE / UPDATE BUTTON */
+
+#saveButton {
+
+    background:#0077b6;
+
+    color:white;
+
+}
+
+
+
+#saveButton:hover {
+
+    background:#023e8a;
+
+}
+
+
+
+
+
+/* CANCEL BUTTON */
+
+#cancelButton {
+
+    background:#6c757d;
+
+    color:white;
+
+    margin-left:10px;
+
+}
+
+
+
+#cancelButton:hover {
+
+    background:#495057;
+
+}
+
+
+
+
+
+
+
+/* ===============================
+   TABLE
+================================ */
+
+table {
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+
+
+
+thead {
+
+    background:#0077b6;
+
+    color:white;
+
+}
+
+
+
+
+th {
+
+    padding:15px;
+
+    text-align:center;
+
+}
+
+
+
+
+
+td {
+
+    padding:14px;
+
+    text-align:center;
+
+    border-bottom:
+
+        1px solid #ddd;
+
+}
+
+
+
+
+
+tbody tr:nth-child(even){
+
+    background:#f1fbff;
+
+}
+
+
+
+
+
+tbody tr:hover {
+
+    background:#d9f3ff;
+
+}
+
+
+
+
+
+
+
+/* ===============================
+   STATUS COLORS
+================================ */
+
+.status-pass {
+
+    color:#198754;
+
+    font-weight:bold;
+
+}
+
+
+
+.status-fail {
+
+    color:#dc3545;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+
+.actions {
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+}
+
+
+
+
+
+.edit-btn {
+
+    background:#ffc107;
+
+    color:#000;
+
+}
+
+
+
+.edit-btn:hover {
+
+    background:#e0a800;
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+
+.delete-btn {
+
+    background:#dc3545;
+
+    color:white;
+
+}
+
+
+
+.delete-btn:hover {
+
+    background:#b02a37;
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+
+
+
+/* ===============================
+   MOBILE DESIGN
+================================ */
+
+@media(max-width:700px){
+
+
+
+    main {
+
+        width:95%;
+
+    }
+
+
+
+    table {
+
+        font-size:14px;
+
+    }
+
+
+
+    th,td {
+
+        padding:10px;
+
+    }
+
+
+
+}
+
+
+/* ===============================
+   FORM BUTTON GROUP
+================================ */
+
+.button-group {
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+    margin-top:20px;
+
+}
+
+
+
+.button-group button {
+
+    width:auto;
+
+    min-width:150px;
+
+}
